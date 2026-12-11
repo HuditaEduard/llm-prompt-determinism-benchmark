@@ -57,6 +57,7 @@ def call_with_retry(client: OpenAI, model: str, sys_prompt: str, usr_prompt: str
                     {"role": "user", "content": usr_prompt},
                 ],
                 temperature=0.2,
+                max_tokens=4096,
             )
             latency_ms = (time.perf_counter() - start) * 1000
             return response, latency_ms
@@ -69,7 +70,7 @@ def call_with_retry(client: OpenAI, model: str, sys_prompt: str, usr_prompt: str
 
 
 def run_benchmark(model: str, base_url: str, api_key: str, n_runs: int, pilot: bool):
-    client = OpenAI(base_url=base_url, api_key=api_key)
+    client = OpenAI(base_url=base_url, api_key=api_key, timeout=180.0)
 
     with open("data/raw/dataset.json", "r", encoding="utf-8") as f:
         dataset = json.load(f)
@@ -156,3 +157,4 @@ if __name__ == "__main__":
 
     api_key = os.getenv("GROQ_API_KEY", "ollama")
     run_benchmark(args.model, args.base_url, api_key, args.runs, args.pilot)
+
