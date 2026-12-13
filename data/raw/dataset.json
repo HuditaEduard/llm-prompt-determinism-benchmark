@@ -1,422 +1,1682 @@
 [
   {
-    "id": "logic_01",
+    "id": "logic_001",
     "domain": "digital_logic",
     "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=0, and C=1. Inputs A and B feed into a 2-input OR gate to produce intermediate signal X. Signals X and C then feed into a 2-input OR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
     "expected_answer": "1",
     "tolerance": 0.0
   },
   {
-    "id": "logic_02",
+    "id": "logic_002",
     "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=0, and C=0. Inputs A and B feed into a 2-input XOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input NOR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
-    "expected_answer": "1",
+    "task": "Compute the 8-bit unsigned integer result of ((0x34 << 3) XOR 0x0F) & 0xFF in decimal.",
+    "expected_answer": "175",
     "tolerance": 0.0
   },
   {
-    "id": "logic_03",
+    "id": "logic_003",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=-42 and B=44 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "2",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_004",
     "domain": "digital_logic",
     "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=0, and C=0. Inputs A and B feed into a 2-input OR gate to produce intermediate signal X. Signals X and C then feed into a 2-input OR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
     "expected_answer": "0",
     "tolerance": 0.0
   },
   {
-    "id": "logic_04",
+    "id": "logic_005",
     "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=0, and C=1. Inputs A and B feed into a 2-input OR gate to produce intermediate signal X. Signals X and C then feed into a 2-input NOR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "task": "Compute the 8-bit unsigned integer result of ((0x92 << 3) XOR 0x0F) & 0xFF in decimal.",
+    "expected_answer": "159",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_006",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=-14 and B=43 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "29",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_007",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=1, and C=1. Inputs A and B feed into a 2-input AND gate to produce intermediate signal X. Signals X and C then feed into a 2-input OR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "expected_answer": "1",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_008",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0xC3 << 2) XOR 0x55) & 0xFF in decimal.",
+    "expected_answer": "89",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_009",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=7 and B=-25 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "-18",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_010",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=1, and C=0. Inputs A and B feed into a 2-input AND gate to produce intermediate signal X. Signals X and C then feed into a 2-input NAND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "expected_answer": "1",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_011",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0x29 << 2) XOR 0x55) & 0xFF in decimal.",
+    "expected_answer": "241",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_012",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=3 and B=-53 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "-50",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_013",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=0, and C=1. Inputs A and B feed into a 2-input AND gate to produce intermediate signal X. Signals X and C then feed into a 2-input NOR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
     "expected_answer": "0",
     "tolerance": 0.0
   },
   {
-    "id": "logic_05",
+    "id": "logic_014",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0x5C << 3) XOR 0x55) & 0xFF in decimal.",
+    "expected_answer": "181",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_015",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=-15 and B=-47 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "-62",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_016",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=0, and C=1. Inputs A and B feed into a 2-input AND gate to produce intermediate signal X. Signals X and C then feed into a 2-input OR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "expected_answer": "1",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_017",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0xEE << 1) XOR 0xAA) & 0xFF in decimal.",
+    "expected_answer": "118",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_018",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=7 and B=52 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "59",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_019",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=0, and C=1. Inputs A and B feed into a 2-input XOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input OR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "expected_answer": "1",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_020",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0xBC << 2) XOR 0x0F) & 0xFF in decimal.",
+    "expected_answer": "255",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_021",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=-21 and B=-2 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "-23",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_022",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=1, and C=1. Inputs A and B feed into a 2-input XOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input NOR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "expected_answer": "0",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_023",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0x49 << 3) XOR 0x55) & 0xFF in decimal.",
+    "expected_answer": "29",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_024",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=-50 and B=-6 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "-56",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_025",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=1, and C=1. Inputs A and B feed into a 2-input XOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input AND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "expected_answer": "1",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_026",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0x47 << 3) XOR 0x55) & 0xFF in decimal.",
+    "expected_answer": "109",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_027",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=-10 and B=63 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "53",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_028",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=1, and C=0. Inputs A and B feed into a 2-input XOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input OR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "expected_answer": "0",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_029",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0x50 << 3) XOR 0x55) & 0xFF in decimal.",
+    "expected_answer": "213",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_030",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=45 and B=38 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "83",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_031",
     "domain": "digital_logic",
     "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=0, and C=0. Inputs A and B feed into a 2-input NOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input NAND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
     "expected_answer": "1",
     "tolerance": 0.0
   },
   {
-    "id": "logic_06",
+    "id": "logic_032",
     "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=0, and C=0. Inputs A and B feed into a 2-input NAND gate to produce intermediate signal X. Signals X and C then feed into a 2-input AND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "task": "Compute the 8-bit unsigned integer result of ((0x28 << 1) XOR 0x0F) & 0xFF in decimal.",
+    "expected_answer": "95",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_033",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=-25 and B=-24 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "-49",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_034",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=0, and C=1. Inputs A and B feed into a 2-input NAND gate to produce intermediate signal X. Signals X and C then feed into a 2-input NOR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
     "expected_answer": "0",
     "tolerance": 0.0
   },
   {
-    "id": "logic_07",
+    "id": "logic_035",
     "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=1, and C=0. Inputs A and B feed into a 2-input NAND gate to produce intermediate signal X. Signals X and C then feed into a 2-input NAND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "task": "Compute the 8-bit unsigned integer result of ((0x88 << 3) XOR 0x55) & 0xFF in decimal.",
+    "expected_answer": "21",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_036",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=-62 and B=-35 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "-97",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_037",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=1, and C=0. Inputs A and B feed into a 2-input XOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input NAND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
     "expected_answer": "1",
     "tolerance": 0.0
   },
   {
-    "id": "logic_08",
+    "id": "logic_038",
     "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=0, and C=1. Inputs A and B feed into a 2-input XOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input AND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
-    "expected_answer": "1",
+    "task": "Compute the 8-bit unsigned integer result of ((0x39 << 2) XOR 0x0F) & 0xFF in decimal.",
+    "expected_answer": "235",
     "tolerance": 0.0
   },
   {
-    "id": "logic_09",
+    "id": "logic_039",
     "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=0, and C=1. Inputs A and B feed into a 2-input XOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input NAND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
-    "expected_answer": "0",
+    "task": "Two 8-bit two's-complement signed integers A=3 and B=-19 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "-16",
     "tolerance": 0.0
   },
   {
-    "id": "logic_10",
-    "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=0, and C=0. Inputs A and B feed into a 2-input OR gate to produce intermediate signal X. Signals X and C then feed into a 2-input NAND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
-    "expected_answer": "1",
-    "tolerance": 0.0
-  },
-  {
-    "id": "logic_11",
-    "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=0, and C=0. Inputs A and B feed into a 2-input NOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input NAND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
-    "expected_answer": "1",
-    "tolerance": 0.0
-  },
-  {
-    "id": "logic_12",
-    "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=1, and C=0. Inputs A and B feed into a 2-input NAND gate to produce intermediate signal X. Signals X and C then feed into a 2-input NAND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
-    "expected_answer": "1",
-    "tolerance": 0.0
-  },
-  {
-    "id": "logic_13",
-    "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=1, and C=0. Inputs A and B feed into a 2-input XOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input OR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
-    "expected_answer": "1",
-    "tolerance": 0.0
-  },
-  {
-    "id": "logic_14",
-    "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=0, and C=1. Inputs A and B feed into a 2-input NOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input NAND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
-    "expected_answer": "0",
-    "tolerance": 0.0
-  },
-  {
-    "id": "logic_15",
-    "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=1, and C=0. Inputs A and B feed into a 2-input OR gate to produce intermediate signal X. Signals X and C then feed into a 2-input AND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
-    "expected_answer": "0",
-    "tolerance": 0.0
-  },
-  {
-    "id": "logic_16",
-    "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=1, and C=1. Inputs A and B feed into a 2-input AND gate to produce intermediate signal X. Signals X and C then feed into a 2-input OR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
-    "expected_answer": "1",
-    "tolerance": 0.0
-  },
-  {
-    "id": "logic_17",
-    "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=0, and C=1. Inputs A and B feed into a 2-input NOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input NOR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
-    "expected_answer": "0",
-    "tolerance": 0.0
-  },
-  {
-    "id": "logic_18",
+    "id": "logic_040",
     "domain": "digital_logic",
     "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=1, and C=0. Inputs A and B feed into a 2-input OR gate to produce intermediate signal X. Signals X and C then feed into a 2-input XOR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
     "expected_answer": "1",
     "tolerance": 0.0
   },
   {
-    "id": "logic_19",
+    "id": "logic_041",
     "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=1, and C=1. Inputs A and B feed into a 2-input NAND gate to produce intermediate signal X. Signals X and C then feed into a 2-input OR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
-    "expected_answer": "1",
-    "tolerance": 0.0
-  },
-  {
-    "id": "logic_20",
-    "domain": "digital_logic",
-    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=1, and C=0. Inputs A and B feed into a 2-input AND gate to produce intermediate signal X. Signals X and C then feed into a 2-input AND gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
-    "expected_answer": "0",
-    "tolerance": 0.0
-  },
-  {
-    "id": "circuit_01",
-    "domain": "analog_circuits",
-    "task": "Calculate the -3 dB cutoff frequency (in Hz, rounded to 2 decimal places) of a first-order RC low-pass filter with R = 220 Ohms and C = 470 nF.",
-    "expected_answer": "1539.22",
-    "tolerance": 0.5
-  },
-  {
-    "id": "circuit_02",
-    "domain": "analog_circuits",
-    "task": "Calculate the resonant frequency (in kHz, rounded to 2 decimal places) of an ideal series LC circuit with L = 2.2 mH and C = 470 nF.",
-    "expected_answer": "4.95",
-    "tolerance": 0.05
-  },
-  {
-    "id": "circuit_03",
-    "domain": "analog_circuits",
-    "task": "Calculate the -3 dB cutoff frequency (in Hz, rounded to 2 decimal places) of a first-order RC low-pass filter with R = 1000 Ohms and C = 220 nF.",
-    "expected_answer": "723.43",
-    "tolerance": 0.5
-  },
-  {
-    "id": "circuit_04",
-    "domain": "analog_circuits",
-    "task": "Calculate the resonant frequency (in kHz, rounded to 2 decimal places) of an ideal series LC circuit with L = 1 mH and C = 100 nF.",
-    "expected_answer": "15.92",
-    "tolerance": 0.05
-  },
-  {
-    "id": "circuit_05",
-    "domain": "analog_circuits",
-    "task": "Calculate the -3 dB cutoff frequency (in Hz, rounded to 2 decimal places) of a first-order RC low-pass filter with R = 1000 Ohms and C = 220 nF.",
-    "expected_answer": "723.43",
-    "tolerance": 0.5
-  },
-  {
-    "id": "circuit_06",
-    "domain": "analog_circuits",
-    "task": "Calculate the resonant frequency (in kHz, rounded to 2 decimal places) of an ideal series LC circuit with L = 10 mH and C = 220 nF.",
-    "expected_answer": "3.39",
-    "tolerance": 0.05
-  },
-  {
-    "id": "circuit_07",
-    "domain": "analog_circuits",
-    "task": "Calculate the -3 dB cutoff frequency (in Hz, rounded to 2 decimal places) of a first-order RC low-pass filter with R = 470 Ohms and C = 220 nF.",
-    "expected_answer": "1539.22",
-    "tolerance": 0.5
-  },
-  {
-    "id": "circuit_08",
-    "domain": "analog_circuits",
-    "task": "Calculate the resonant frequency (in kHz, rounded to 2 decimal places) of an ideal series LC circuit with L = 1 mH and C = 470 nF.",
-    "expected_answer": "7.34",
-    "tolerance": 0.05
-  },
-  {
-    "id": "circuit_09",
-    "domain": "analog_circuits",
-    "task": "Calculate the -3 dB cutoff frequency (in Hz, rounded to 2 decimal places) of a first-order RC low-pass filter with R = 4700 Ohms and C = 10 nF.",
-    "expected_answer": "3386.28",
-    "tolerance": 0.5
-  },
-  {
-    "id": "circuit_10",
-    "domain": "analog_circuits",
-    "task": "Calculate the resonant frequency (in kHz, rounded to 2 decimal places) of an ideal series LC circuit with L = 47 mH and C = 220 nF.",
-    "expected_answer": "1.57",
-    "tolerance": 0.05
-  },
-  {
-    "id": "circuit_11",
-    "domain": "analog_circuits",
-    "task": "Calculate the -3 dB cutoff frequency (in Hz, rounded to 2 decimal places) of a first-order RC low-pass filter with R = 10000 Ohms and C = 47 nF.",
-    "expected_answer": "338.63",
-    "tolerance": 0.5
-  },
-  {
-    "id": "circuit_12",
-    "domain": "analog_circuits",
-    "task": "Calculate the resonant frequency (in kHz, rounded to 2 decimal places) of an ideal series LC circuit with L = 47 mH and C = 47 nF.",
-    "expected_answer": "3.39",
-    "tolerance": 0.05
-  },
-  {
-    "id": "circuit_13",
-    "domain": "analog_circuits",
-    "task": "Calculate the -3 dB cutoff frequency (in Hz, rounded to 2 decimal places) of a first-order RC low-pass filter with R = 100 Ohms and C = 47 nF.",
-    "expected_answer": "33862.75",
-    "tolerance": 0.5
-  },
-  {
-    "id": "circuit_14",
-    "domain": "analog_circuits",
-    "task": "Calculate the resonant frequency (in kHz, rounded to 2 decimal places) of an ideal series LC circuit with L = 10 mH and C = 22 nF.",
-    "expected_answer": "10.73",
-    "tolerance": 0.05
-  },
-  {
-    "id": "circuit_15",
-    "domain": "analog_circuits",
-    "task": "Calculate the -3 dB cutoff frequency (in Hz, rounded to 2 decimal places) of a first-order RC low-pass filter with R = 1000 Ohms and C = 10 nF.",
-    "expected_answer": "15915.49",
-    "tolerance": 0.5
-  },
-  {
-    "id": "circuit_16",
-    "domain": "analog_circuits",
-    "task": "Calculate the resonant frequency (in kHz, rounded to 2 decimal places) of an ideal series LC circuit with L = 47 mH and C = 470 nF.",
-    "expected_answer": "1.07",
-    "tolerance": 0.05
-  },
-  {
-    "id": "circuit_17",
-    "domain": "analog_circuits",
-    "task": "Calculate the -3 dB cutoff frequency (in Hz, rounded to 2 decimal places) of a first-order RC low-pass filter with R = 470 Ohms and C = 220 nF.",
-    "expected_answer": "1539.22",
-    "tolerance": 0.5
-  },
-  {
-    "id": "circuit_18",
-    "domain": "analog_circuits",
-    "task": "Calculate the resonant frequency (in kHz, rounded to 2 decimal places) of an ideal series LC circuit with L = 2.2 mH and C = 220 nF.",
-    "expected_answer": "7.23",
-    "tolerance": 0.05
-  },
-  {
-    "id": "circuit_19",
-    "domain": "analog_circuits",
-    "task": "Calculate the -3 dB cutoff frequency (in Hz, rounded to 2 decimal places) of a first-order RC low-pass filter with R = 100 Ohms and C = 470 nF.",
-    "expected_answer": "3386.28",
-    "tolerance": 0.5
-  },
-  {
-    "id": "circuit_20",
-    "domain": "analog_circuits",
-    "task": "Calculate the resonant frequency (in kHz, rounded to 2 decimal places) of an ideal series LC circuit with L = 4.7 mH and C = 470 nF.",
-    "expected_answer": "3.39",
-    "tolerance": 0.05
-  },
-  {
-    "id": "cpp_01",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 21;\nint y = ((x << 3) ^ 0x0F) & 0xFF;\nstd::cout << y;",
+    "task": "Compute the 8-bit unsigned integer result of ((0xD4 << 1) XOR 0x0F) & 0xFF in decimal.",
     "expected_answer": "167",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_02",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 9;\nint y = ((x << 2) ^ 0x0F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "43",
+    "id": "logic_042",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=18 and B=61 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "79",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_03",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 22;\nint y = ((x << 3) ^ 0x0F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "191",
+    "id": "logic_043",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=0, and C=1. Inputs A and B feed into a 2-input XOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input OR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "expected_answer": "1",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_04",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 24;\nint y = ((x << 2) ^ 0x1F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "127",
+    "id": "logic_044",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0x1F << 1) XOR 0x0F) & 0xFF in decimal.",
+    "expected_answer": "49",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_05",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 5;\nint y = ((x << 1) ^ 0x1F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "21",
+    "id": "logic_045",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=-43 and B=60 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "17",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_06",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 14;\nint y = ((x << 1) ^ 0x0F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "19",
+    "id": "logic_046",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=0, and C=0. Inputs A and B feed into a 2-input NAND gate to produce intermediate signal X. Signals X and C then feed into a 2-input NOR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "expected_answer": "0",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_07",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 12;\nint y = ((x << 3) ^ 0x0F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "111",
+    "id": "logic_047",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0x3B << 2) XOR 0xAA) & 0xFF in decimal.",
+    "expected_answer": "70",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_08",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 7;\nint y = ((x << 3) ^ 0x1F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "39",
+    "id": "logic_048",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=-10 and B=-13 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "-23",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_09",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 7;\nint y = ((x << 3) ^ 0x0F) & 0xFF;\nstd::cout << y;",
+    "id": "logic_049",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=1, and C=1. Inputs A and B feed into a 2-input NAND gate to produce intermediate signal X. Signals X and C then feed into a 2-input NOR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "expected_answer": "0",
+    "tolerance": 0.0
+  },
+  {
+    "id": "logic_050",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0x84 << 1) XOR 0x3F) & 0xFF in decimal.",
     "expected_answer": "55",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_10",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 9;\nint y = ((x << 3) ^ 0x1F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "87",
+    "id": "logic_051",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=-7 and B=-48 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "-55",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_11",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 22;\nint y = ((x << 1) ^ 0x1F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "51",
+    "id": "logic_052",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=0, and C=0. Inputs A and B feed into a 2-input NOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input OR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "expected_answer": "0",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_12",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 21;\nint y = ((x << 3) ^ 0x1F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "183",
+    "id": "logic_053",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0x12 << 1) XOR 0x0F) & 0xFF in decimal.",
+    "expected_answer": "43",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_13",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 11;\nint y = ((x << 3) ^ 0x3F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "103",
+    "id": "logic_054",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=-6 and B=-47 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "-53",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_14",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 11;\nint y = ((x << 3) ^ 0x1F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "71",
+    "id": "logic_055",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=0, B=1, and C=0. Inputs A and B feed into a 2-input NOR gate to produce intermediate signal X. Signals X and C then feed into a 2-input OR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "expected_answer": "0",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_15",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 17;\nint y = ((x << 3) ^ 0x3F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "183",
+    "id": "logic_056",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0x58 << 3) XOR 0xAA) & 0xFF in decimal.",
+    "expected_answer": "106",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_16",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 16;\nint y = ((x << 2) ^ 0x3F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "127",
+    "id": "logic_057",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=-10 and B=-31 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "-41",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_17",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 19;\nint y = ((x << 1) ^ 0x0F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "41",
+    "id": "logic_058",
+    "domain": "digital_logic",
+    "task": "A 2-stage digital logic circuit takes binary inputs A=1, B=0, and C=1. Inputs A and B feed into a 2-input NAND gate to produce intermediate signal X. Signals X and C then feed into a 2-input OR gate to produce final output Q. Determine the exact binary value (0 or 1) of Q.",
+    "expected_answer": "1",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_18",
-    "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 12;\nint y = ((x << 1) ^ 0x1F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "7",
+    "id": "logic_059",
+    "domain": "digital_logic",
+    "task": "Compute the 8-bit unsigned integer result of ((0x29 << 1) XOR 0xAA) & 0xFF in decimal.",
+    "expected_answer": "248",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_19",
+    "id": "logic_060",
+    "domain": "digital_logic",
+    "task": "Two 8-bit two's-complement signed integers A=26 and B=44 are added with wrap-around. What is the resulting 8-bit signed decimal value?",
+    "expected_answer": "70",
+    "tolerance": 0.0
+  },
+  {
+    "id": "circuit_001",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 15.0 V, series resistor R1 = 4.7 kOhm, and shunt resistor R2 = 1.0 kOhm connected in parallel with a load RL = 47.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "2.586",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_002",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 1.5 kOhm and C = 10.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "0.0150",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_003",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 10.0 kOhm, feedback resistor Rf = 47.0 kOhm, and input voltage Vin = 1.2 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "-5.640",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_004",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 0.5 mA, current gain beta = 100, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "5000.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_005",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 9.0 V, series resistor R1 = 2.2 kOhm, and shunt resistor R2 = 10.0 kOhm connected in parallel with a load RL = 22.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "6.818",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_006",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 2.2 kOhm and C = 100.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "0.2200",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_007",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 5.0 kOhm, feedback resistor Rf = 100.0 kOhm, and input voltage Vin = -0.8 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "16.000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_008",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 1.0 mA, current gain beta = 80, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "2000.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_009",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 15.0 V, series resistor R1 = 10.0 kOhm, and shunt resistor R2 = 1.0 kOhm connected in parallel with a load RL = 10.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "1.250",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_010",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 22.0 kOhm and C = 10.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "0.2200",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_011",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 2.0 kOhm, feedback resistor Rf = 22.0 kOhm, and input voltage Vin = -1.5 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "16.500",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_012",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 2.0 mA, current gain beta = 150, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "1875.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_013",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 15.0 V, series resistor R1 = 2.2 kOhm, and shunt resistor R2 = 6.8 kOhm connected in parallel with a load RL = 10.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "9.718",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_014",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 2.2 kOhm and C = 100.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "0.2200",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_015",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 5.0 kOhm, feedback resistor Rf = 47.0 kOhm, and input voltage Vin = -1.5 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "14.100",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_016",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 2.0 mA, current gain beta = 120, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "1500.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_017",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 15.0 V, series resistor R1 = 10.0 kOhm, and shunt resistor R2 = 6.8 kOhm connected in parallel with a load RL = 10.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "4.322",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_018",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 2.2 kOhm and C = 47.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "0.1034",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_019",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 2.0 kOhm, feedback resistor Rf = 15.0 kOhm, and input voltage Vin = -0.8 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "6.000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_020",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 4.0 mA, current gain beta = 120, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "750.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_021",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 5.0 V, series resistor R1 = 1.0 kOhm, and shunt resistor R2 = 10.0 kOhm connected in parallel with a load RL = 22.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "4.365",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_022",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 22.0 kOhm and C = 220.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "4.8400",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_023",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 2.0 kOhm, feedback resistor Rf = 15.0 kOhm, and input voltage Vin = -0.8 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "6.000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_024",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 1.0 mA, current gain beta = 80, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "2000.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_025",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 24.0 V, series resistor R1 = 1.0 kOhm, and shunt resistor R2 = 2.2 kOhm connected in parallel with a load RL = 22.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "16.000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_026",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 1.5 kOhm and C = 220.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "0.3300",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_027",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 10.0 kOhm, feedback resistor Rf = 15.0 kOhm, and input voltage Vin = -0.8 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "1.200",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_028",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 2.5 mA, current gain beta = 80, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "800.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_029",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 15.0 V, series resistor R1 = 10.0 kOhm, and shunt resistor R2 = 10.0 kOhm connected in parallel with a load RL = 47.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "6.779",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_030",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 4.7 kOhm and C = 47.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "0.2209",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_031",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 10.0 kOhm, feedback resistor Rf = 47.0 kOhm, and input voltage Vin = -0.8 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "3.760",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_032",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 1.0 mA, current gain beta = 120, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "3000.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_033",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 15.0 V, series resistor R1 = 2.2 kOhm, and shunt resistor R2 = 4.7 kOhm connected in parallel with a load RL = 22.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "9.566",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_034",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 4.7 kOhm and C = 10.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "0.0470",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_035",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 5.0 kOhm, feedback resistor Rf = 15.0 kOhm, and input voltage Vin = -1.5 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "4.500",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_036",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 0.5 mA, current gain beta = 200, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "10000.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_037",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 9.0 V, series resistor R1 = 10.0 kOhm, and shunt resistor R2 = 4.7 kOhm connected in parallel with a load RL = 10.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "2.180",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_038",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 4.7 kOhm and C = 10.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "0.0470",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_039",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 5.0 kOhm, feedback resistor Rf = 47.0 kOhm, and input voltage Vin = -0.8 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "7.520",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_040",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 1.0 mA, current gain beta = 150, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "3750.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_041",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 24.0 V, series resistor R1 = 3.3 kOhm, and shunt resistor R2 = 10.0 kOhm connected in parallel with a load RL = 47.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "17.140",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_042",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 22.0 kOhm and C = 10.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "0.2200",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_043",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 5.0 kOhm, feedback resistor Rf = 15.0 kOhm, and input voltage Vin = 2.0 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "-6.000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_044",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 1.0 mA, current gain beta = 120, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "3000.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_045",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 5.0 V, series resistor R1 = 1.0 kOhm, and shunt resistor R2 = 10.0 kOhm connected in parallel with a load RL = 10.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "4.167",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_046",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 4.7 kOhm and C = 47.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "0.2209",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_047",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 2.0 kOhm, feedback resistor Rf = 47.0 kOhm, and input voltage Vin = 2.0 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "-47.000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_048",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 1.0 mA, current gain beta = 120, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "3000.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_049",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 24.0 V, series resistor R1 = 4.7 kOhm, and shunt resistor R2 = 4.7 kOhm connected in parallel with a load RL = 10.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "9.717",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_050",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 1.5 kOhm and C = 100.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "0.1500",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_051",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 2.0 kOhm, feedback resistor Rf = 15.0 kOhm, and input voltage Vin = 0.5 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "-3.750",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_052",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 1.5 mA, current gain beta = 100, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "1666.67",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_053",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 12.0 V, series resistor R1 = 2.2 kOhm, and shunt resistor R2 = 6.8 kOhm connected in parallel with a load RL = 47.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "8.757",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_054",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 10.0 kOhm and C = 220.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "2.2000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_055",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 2.0 kOhm, feedback resistor Rf = 15.0 kOhm, and input voltage Vin = -1.5 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "11.250",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_056",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 4.0 mA, current gain beta = 100, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "625.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_057",
+    "domain": "analog_circuits",
+    "task": "A resistive voltage divider has Vin = 24.0 V, series resistor R1 = 1.0 kOhm, and shunt resistor R2 = 4.7 kOhm connected in parallel with a load RL = 47.0 kOhm. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "19.448",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_058",
+    "domain": "analog_circuits",
+    "task": "An RC low-pass filter uses R = 22.0 kOhm and C = 22.0 nF. Calculate the time constant tau in milliseconds (ms) (round to 4 decimal places).",
+    "expected_answer": "0.4840",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_059",
+    "domain": "analog_circuits",
+    "task": "An ideal inverting operational amplifier has Rin = 2.0 kOhm, feedback resistor Rf = 15.0 kOhm, and input voltage Vin = 1.2 V. Calculate Vout in Volts (round to 3 decimal places).",
+    "expected_answer": "-9.000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "circuit_060",
+    "domain": "analog_circuits",
+    "task": "A BJT operates in the forward-active region with collector current IC = 1.5 mA, current gain beta = 120, and thermal voltage VT = 25 mV. Calculate the small-signal input resistance r_pi in Ohms (round to 2 decimal places).",
+    "expected_answer": "2000.00",
+    "tolerance": 0.01
+  },
+  {
+    "id": "cpp_001",
     "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 5;\nint y = ((x << 3) ^ 0x3F) & 0xFF;\nstd::cout << y;",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 4;\nfor (int k = 1; k <= 5; k += 3) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "11",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_002",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {12, 5, 12, 3, 7};\nint *p = a + 3;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "2",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_003",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 36;\nfor (int i = 0; i < 4; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "19",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_004",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 3;\nfor (int k = 1; k <= 8; k += 2) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "-13",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_005",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {8, 2, 4, 13, 7};\nint *p = a + 2;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "24",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_006",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 52;\nfor (int i = 0; i < 4; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
     "expected_answer": "23",
     "tolerance": 0.0
   },
   {
-    "id": "cpp_20",
+    "id": "cpp_007",
     "domain": "cpp_execution",
-    "task": "Determine the exact integer printed to stdout by the following C++ snippet:\nint x = 12;\nint y = ((x << 3) ^ 0x0F) & 0xFF;\nstd::cout << y;",
-    "expected_answer": "111",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 2;\nfor (int k = 1; k <= 9; k += 2) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "-23",
     "tolerance": 0.0
+  },
+  {
+    "id": "cpp_008",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {8, 15, 2, 15, 9};\nint *p = a + 1;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "-4",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_009",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 22;\nfor (int i = 0; i < 6; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "7",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_010",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 4;\nfor (int k = 1; k <= 10; k += 3) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "24",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_011",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {5, 2, 12, 5, 8};\nint *p = a + 2;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "8",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_012",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 27;\nfor (int i = 0; i < 3; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "13",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_013",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 9;\nfor (int k = 1; k <= 9; k += 3) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "9",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_014",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {8, 12, 15, 10, 7};\nint *p = a + 1;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "22",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_015",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 17;\nfor (int i = 0; i < 5; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "7",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_016",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 5;\nfor (int k = 1; k <= 7; k += 4) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "-1",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_017",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {2, 3, 11, 8, 7};\nint *p = a + 3;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "3",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_018",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 60;\nfor (int i = 0; i < 5; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "15",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_019",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 9;\nfor (int k = 1; k <= 11; k += 4) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "-6",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_020",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {3, 8, 11, 5, 6};\nint *p = a + 1;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "19",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_021",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 55;\nfor (int i = 0; i < 6; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "10",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_022",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 9;\nfor (int k = 1; k <= 5; k += 4) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "3",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_023",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {12, 13, 13, 13, 12};\nint *p = a + 1;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "14",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_024",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 33;\nfor (int i = 0; i < 6; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "13",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_025",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 6;\nfor (int k = 1; k <= 6; k += 4) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "0",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_026",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {11, 7, 12, 15, 3};\nint *p = a + 3;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "-6",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_027",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 29;\nfor (int i = 0; i < 5; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "9",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_028",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 7;\nfor (int k = 1; k <= 11; k += 3) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "27",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_029",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {13, 6, 10, 4, 5};\nint *p = a + 2;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "2",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_030",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 52;\nfor (int i = 0; i < 6; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "19",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_031",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 10;\nfor (int k = 1; k <= 7; k += 4) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "4",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_032",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {6, 8, 10, 15, 2};\nint *p = a + 2;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "22",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_033",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 28;\nfor (int i = 0; i < 4; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "17",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_034",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 10;\nfor (int k = 1; k <= 11; k += 4) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "-5",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_035",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {12, 7, 9, 9, 9};\nint *p = a + 3;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "9",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_036",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 23;\nfor (int i = 0; i < 6; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "8",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_037",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 2;\nfor (int k = 1; k <= 7; k += 4) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "-4",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_038",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {6, 10, 12, 12, 11};\nint *p = a + 2;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "14",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_039",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 15;\nfor (int i = 0; i < 4; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "15",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_040",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 4;\nfor (int k = 1; k <= 9; k += 2) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "-21",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_041",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {4, 2, 2, 5, 9};\nint *p = a + 3;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "16",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_042",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 59;\nfor (int i = 0; i < 3; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "21",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_043",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 10;\nfor (int k = 1; k <= 12; k += 3) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "30",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_044",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {5, 13, 13, 8, 9};\nint *p = a + 2;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "3",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_045",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 25;\nfor (int i = 0; i < 4; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "10",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_046",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 7;\nfor (int k = 1; k <= 5; k += 2) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "-2",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_047",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {5, 4, 14, 13, 10};\nint *p = a + 2;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "22",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_048",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 13;\nfor (int i = 0; i < 4; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "11",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_049",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 3;\nfor (int k = 1; k <= 6; k += 3) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "10",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_050",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {14, 9, 12, 10, 10};\nint *p = a + 3;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "8",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_051",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 30;\nfor (int i = 0; i < 6; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "15",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_052",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 8;\nfor (int k = 1; k <= 11; k += 4) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "-7",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_053",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {4, 13, 15, 9, 9};\nint *p = a + 2;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "5",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_054",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 58;\nfor (int i = 0; i < 4; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "22",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_055",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 8;\nfor (int k = 1; k <= 9; k += 4) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "-7",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_056",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {12, 5, 6, 9, 3};\nint *p = a + 3;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "0",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_057",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 28;\nfor (int i = 0; i < 4; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "17",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_058",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `acc` after executing:\n```cpp\nint acc = 6;\nfor (int k = 1; k <= 9; k += 3) {\n    acc += (k % 2 == 0) ? (k * 2) : (-k);\n}\n```",
+    "expected_answer": "6",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_059",
+    "domain": "cpp_execution",
+    "task": "What is the integer value of `res` after executing:\n```cpp\nint a[5] = {10, 3, 4, 4, 5};\nint *p = a + 2;\nint res = (*(p + 1)) * 2 - (*(p - 1));\n```",
+    "expected_answer": "5",
+    "tolerance": 0.0
+  },
+  {
+    "id": "cpp_060",
+    "domain": "cpp_execution",
+    "task": "What is the final integer value of `x` after executing:\n```cpp\nint x = 54;\nfor (int i = 0; i < 4; ++i) {\n    x = (x & 1) ? ((x >> 1) + 3) : (x + 5);\n}\n```",
+    "expected_answer": "21",
+    "tolerance": 0.0
+  },
+  {
+    "id": "sig_001",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 15 is linearly convolved with an impulse response h[n] of length 6. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "20",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_002",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*150*t) + 1.5*sin(2*pi*3500*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "7000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_003",
+    "domain": "signals_and_systems",
+    "task": "An N = 1024-point DFT is computed on a signal sampled at fs = 48000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "46.875",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_004",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 12 is linearly convolved with an impulse response h[n] of length 10. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "21",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_005",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*600*t) + 1.5*sin(2*pi*1200*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "2400",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_006",
+    "domain": "signals_and_systems",
+    "task": "An N = 2048-point DFT is computed on a signal sampled at fs = 16000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "7.812",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_007",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 10 is linearly convolved with an impulse response h[n] of length 12. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "21",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_008",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*150*t) + 1.5*sin(2*pi*4200*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "8400",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_009",
+    "domain": "signals_and_systems",
+    "task": "An N = 2048-point DFT is computed on a signal sampled at fs = 48000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "23.438",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_010",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 4 is linearly convolved with an impulse response h[n] of length 8. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "11",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_011",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*400*t) + 1.5*sin(2*pi*3500*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "7000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_012",
+    "domain": "signals_and_systems",
+    "task": "An N = 512-point DFT is computed on a signal sampled at fs = 48000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "93.750",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_013",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 11 is linearly convolved with an impulse response h[n] of length 6. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "16",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_014",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*400*t) + 1.5*sin(2*pi*3500*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "7000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_015",
+    "domain": "signals_and_systems",
+    "task": "An N = 256-point DFT is computed on a signal sampled at fs = 48000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "187.500",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_016",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 10 is linearly convolved with an impulse response h[n] of length 8. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "17",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_017",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*600*t) + 1.5*sin(2*pi*1800*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "3600",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_018",
+    "domain": "signals_and_systems",
+    "task": "An N = 512-point DFT is computed on a signal sampled at fs = 48000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "93.750",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_019",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 13 is linearly convolved with an impulse response h[n] of length 11. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "23",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_020",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*150*t) + 1.5*sin(2*pi*3500*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "7000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_021",
+    "domain": "signals_and_systems",
+    "task": "An N = 256-point DFT is computed on a signal sampled at fs = 8000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "31.250",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_022",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 14 is linearly convolved with an impulse response h[n] of length 9. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "22",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_023",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*250*t) + 1.5*sin(2*pi*3500*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "7000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_024",
+    "domain": "signals_and_systems",
+    "task": "An N = 256-point DFT is computed on a signal sampled at fs = 16000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "62.500",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_025",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 8 is linearly convolved with an impulse response h[n] of length 9. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "16",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_026",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*400*t) + 1.5*sin(2*pi*1800*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "3600",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_027",
+    "domain": "signals_and_systems",
+    "task": "An N = 1024-point DFT is computed on a signal sampled at fs = 48000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "46.875",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_028",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 9 is linearly convolved with an impulse response h[n] of length 9. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "17",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_029",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*400*t) + 1.5*sin(2*pi*3500*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "7000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_030",
+    "domain": "signals_and_systems",
+    "task": "An N = 256-point DFT is computed on a signal sampled at fs = 32000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "125.000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_031",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 11 is linearly convolved with an impulse response h[n] of length 3. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "13",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_032",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*800*t) + 1.5*sin(2*pi*1200*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "2400",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_033",
+    "domain": "signals_and_systems",
+    "task": "An N = 512-point DFT is computed on a signal sampled at fs = 32000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "62.500",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_034",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 14 is linearly convolved with an impulse response h[n] of length 4. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "17",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_035",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*150*t) + 1.5*sin(2*pi*1200*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "2400",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_036",
+    "domain": "signals_and_systems",
+    "task": "An N = 512-point DFT is computed on a signal sampled at fs = 16000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "31.250",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_037",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 4 is linearly convolved with an impulse response h[n] of length 12. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "15",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_038",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*250*t) + 1.5*sin(2*pi*1800*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "3600",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_039",
+    "domain": "signals_and_systems",
+    "task": "An N = 2048-point DFT is computed on a signal sampled at fs = 16000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "7.812",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_040",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 14 is linearly convolved with an impulse response h[n] of length 4. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "17",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_041",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*800*t) + 1.5*sin(2*pi*1800*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "3600",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_042",
+    "domain": "signals_and_systems",
+    "task": "An N = 1024-point DFT is computed on a signal sampled at fs = 48000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "46.875",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_043",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 16 is linearly convolved with an impulse response h[n] of length 8. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "23",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_044",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*250*t) + 1.5*sin(2*pi*4200*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "8400",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_045",
+    "domain": "signals_and_systems",
+    "task": "An N = 512-point DFT is computed on a signal sampled at fs = 8000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "15.625",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_046",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 8 is linearly convolved with an impulse response h[n] of length 4. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "11",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_047",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*800*t) + 1.5*sin(2*pi*1200*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "2400",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_048",
+    "domain": "signals_and_systems",
+    "task": "An N = 2048-point DFT is computed on a signal sampled at fs = 32000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "15.625",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_049",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 10 is linearly convolved with an impulse response h[n] of length 6. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "15",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_050",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*150*t) + 1.5*sin(2*pi*4200*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "8400",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_051",
+    "domain": "signals_and_systems",
+    "task": "An N = 256-point DFT is computed on a signal sampled at fs = 16000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "62.500",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_052",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 15 is linearly convolved with an impulse response h[n] of length 7. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "21",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_053",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*800*t) + 1.5*sin(2*pi*1200*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "2400",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_054",
+    "domain": "signals_and_systems",
+    "task": "An N = 1024-point DFT is computed on a signal sampled at fs = 8000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "7.812",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_055",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 12 is linearly convolved with an impulse response h[n] of length 9. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "20",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_056",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*400*t) + 1.5*sin(2*pi*1200*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "2400",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_057",
+    "domain": "signals_and_systems",
+    "task": "An N = 256-point DFT is computed on a signal sampled at fs = 32000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "125.000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_058",
+    "domain": "signals_and_systems",
+    "task": "A finite discrete-time sequence x[n] of length 10 is linearly convolved with an impulse response h[n] of length 10. What is the exact sample length of y[n] = x[n] * h[n]?",
+    "expected_answer": "19",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_059",
+    "domain": "signals_and_systems",
+    "task": "A continuous-time signal is x(t) = 3*cos(2*pi*150*t) + 1.5*sin(2*pi*3500*t). What is the minimum Nyquist sampling rate fs in Hz required to avoid aliasing?",
+    "expected_answer": "7000",
+    "tolerance": 0.01
+  },
+  {
+    "id": "sig_060",
+    "domain": "signals_and_systems",
+    "task": "An N = 2048-point DFT is computed on a signal sampled at fs = 32000 Hz. Calculate the frequency bin spacing delta_f in Hz (round to 3 decimal places).",
+    "expected_answer": "15.625",
+    "tolerance": 0.01
   }
 ]
